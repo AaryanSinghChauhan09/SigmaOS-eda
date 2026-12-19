@@ -1,6 +1,6 @@
 ---
 name: sigmaos-eda-maintenance
-description: Maintain SigmaOS-eda (sigmaos): Maintain SigmaOS-eda implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-eda (sigmaos): Maintain SigmaOS-eda implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-eda Maintenance & Parity Skill
