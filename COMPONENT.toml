@@ -1,5 +1,6 @@
 [component]
 name = "eda"
+description = "sigmaos-eda CLI — summarize a CSV file"
 id = "sigmaos-eda"
 kind = "component"
 license = "GPL-3.0-or-later"
