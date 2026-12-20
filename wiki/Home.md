@@ -1,6 +1,6 @@
 # SigmaOS-eda
 
-SigmaOS -eda component.
+sigmaos-eda CLI — summarize a CSV file.
 
 ## Overview
 
