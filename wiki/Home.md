@@ -4,7 +4,7 @@ sigmaos-eda CLI — summarize a CSV file.
 
 ## Overview
 
-`SigmaOS-eda` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-eda` — sigmaos-eda CLI — summarize a CSV file. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
