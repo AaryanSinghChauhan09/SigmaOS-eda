@@ -1,6 +1,6 @@
 [component]
 name = "eda"
-description = "sigmaos-eda CLI — summarize a CSV file"
+description = "Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts"
 id = "sigmaos-eda"
 kind = "component"
 license = "GPL-3.0-or-later"

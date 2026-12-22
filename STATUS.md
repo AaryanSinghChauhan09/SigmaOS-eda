@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** sigmaos-eda CLI — summarize a CSV file
+- **Description:** Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `eda` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

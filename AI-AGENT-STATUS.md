@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-eda
-- **Description:** sigmaos-eda CLI — summarize a CSV file
+- **Description:** Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts
 - **Implementation:** Rust — 2 source file(s), ~313 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs: replace placeholder wiki description with real component description (2026-12-21)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: sync component contract provides and agent status (2026-12-22)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 

@@ -1,10 +1,10 @@
 # SigmaOS-eda
 
-sigmaos-eda CLI — summarize a CSV file.
+Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts.
 
 ## Overview
 
-`SigmaOS-eda` — sigmaos-eda CLI — summarize a CSV file. It follows the fleet-wide
+`SigmaOS-eda` — Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -1,10 +1,10 @@
 # SigmaOS-eda Component Wiki
 
-sigmaos-eda CLI — summarize a CSV file
+Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts
 
 ## Overview
 
-SigmaOS-eda is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-eda`
 
