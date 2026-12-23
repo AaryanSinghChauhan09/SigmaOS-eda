@@ -3,6 +3,7 @@ name = "SigmaOS-eda"
 description = "Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts"
 id = "sigmaos-eda"
 kind = "component"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
@@ -16,3 +17,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
