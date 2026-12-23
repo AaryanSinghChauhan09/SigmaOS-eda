@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-eda` code, tests, manifests, or docum
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-eda" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
